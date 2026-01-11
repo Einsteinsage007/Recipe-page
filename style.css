@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Young+Serif&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+.main {
+  background-color: white;
+  width: 300px;
+}
+:root {
+  --White: hsl(0, 0%, 100%);
+
+  --Stone100: hsl(30, 54%, 90%);
+  --Stone150: hsl(30, 18%, 87%);
+  --Stone600: hsl(30, 10%, 34%);
+  --Stone900: hsl(24, 5%, 18%);
+
+  --Brown800: hsl(14, 45%, 36%);
+
+  --Rose800: hsl(332, 51%, 32%);
+  --Rose50: hsl(330, 100%, 98%);
+}
+body {
+  width: auto;
+  max-width: 1440px;
+  background-color: var(--Stone100);
+}
+.main {
+  width: 600px;
+  background-color: var(--White);
+  border-radius: 15px;
+  margin: auto;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  padding: 30px;
+}
+img {
+  border-radius: 15px;
+  width: 600px;
+  height: 300px;
+  margin-bottom: 20px;
+}
+h1,
+h2 {
+  font-family: "Young Serif", serif;
+  color: var(--Brown800);
+}
+h1 {
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+.preptime {
+  background-color: var(--Rose50);
+  margin: auto;
+  padding: 10px 20px;
+  border-radius: 15px;
+}
+h4 {
+  color: var(--Rose800);
+}
+.preptime ul li {
+  padding: 3px 18px;
+}
+.ing {
+  width: 600px;
+  margin: auto;
+  padding-bottom: 10px;
+}
+.ing ul li::marker {
+  color: var(--Brown800);
+}
+.brown {
+  color: var(--Brown800);
+  font-weight: 700;
+}
+.meg1 {
+  display: flex;
+  gap: 250px;
+}
+.meg2 {
+  display: flex;
+  gap: 272px;
+}
+.meg3 {
+  display: flex;
+  gap: 265px;
+}
+.instruct {
+  padding-bottom: 10px;
+  margin: auto;
+}
+.instruct ol li::marker {
+  color: var(--Brown800);
+}
+.meg4 {
+  display: flex;
+  gap: 290px;
+}
+
+/* font-family: "Young Serif", serif; 
+font-family: "Outfit", sans-serif; */
